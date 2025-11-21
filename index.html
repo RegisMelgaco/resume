@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Curriculum - Régis Melgaço de Andrade</title>
+  <link rel="stylesheet" href="./reset.css">
+  <link rel="icon" href="./favicon.ico" type="image/x-icon">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Roboto+Flex:opsz,wght@8..144,100..1000&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+</head>
+
+<style>
+  * {
+    font-family: "Urbanist", sans-serif;
+    font-style: normal;
+    font-optical-sizing: auto;
+  }
+
+  main {
+    height: 29.7cm;
+    width: 21cm;
+    padding: 1cm;
+
+    background-color: white;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: "PT Serif", serif;
+    font-weight: 500;
+    font-style: normal;
+    font-family: "Urbanist", sans-serif;
+    margin-block-start: .4em;
+  }
+
+  h1 {
+    font-size: 2em;
+  }
+
+  h2 {
+    font-size: 1.8em;
+  }
+
+  h3 {
+    font-size: 1.3em;
+    padding: 0 0 .3em;
+  }
+
+  h4 {
+    font-size: 1.2em;
+    font-weight: bold;
+    padding: 0 0 .3em;
+  }
+
+  p {
+    padding: .3em 0;
+  }
+
+  b {
+    font-weight: bold;
+  }
+
+  i {
+    font-style: italic;
+  }
+
+  th,
+  td {
+    text-align: start;
+    padding: .2em .5em;
+  }
+
+  .subtitle {
+    font-size: 1.5em;
+    font-style: italic;
+  }
+
+  .row {
+    display: flex;
+    align-items: center;
+
+    h2 {
+      margin: 0 1em;
+    }
+
+    margin: 1.2em 0 .8em;
+  }
+
+  .division {
+    flex-grow: 1;
+    border: 1pt solid gray;
+    height: 0;
+  }
+
+  #education {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+
+    section {
+      margin: 0 1em;
+    }
+  }
+
+  #contacts {
+    justify-content: space-evenly;
+    display: flex;
+    flex-direction: column;
+    background-color: #F5DD9D;
+    border-radius: .2em;
+
+    ul {
+      display: flex;
+      flex-direction: column;
+      gap: .5em;
+      list-style-type: none;
+      padding: 1em;
+    }
+  }
+
+  .row-2 {
+    display: grid;
+    grid-template-columns: 6fr 4fr;
+    gap: 1em;
+  }
+
+  .row-3 {
+    display: grid;
+    grid-template-columns: 6fr 4fr;
+    gap: 1em;
+  }
+
+  .row-4 {
+    display: grid;
+    grid-template-columns: 6fr 4fr;
+    gap: 1em;
+  }
+</style>
+
+<body>
+  <main>
+    <!-- Titulo -->
+    <section>
+      <h1>Régis Melgaço de Andrade</h1>
+      <h1 class="subtitle">Curriculum Vitae</h1>
+    </section>
+
+    <div class="row-1">
+      <!-- Apresentação -->
+      <section id="presentation">
+        <h2>Presentation</h2>
+        <p>
+          I am a software engineer with solid experience in analyzing and solving complex problems, possessing a
+          strong
+          critical sense. Throughout my career, I have distinguished myself through adaptability, easily navigating
+          changes in domains, teams, and technologies, and through frankness, always maintaining transparency in my
+          actions. I gratefully receive constructive criticism, as it has been fundamental to my personal and
+          professional
+          development, and I strive to exercise empathy when supporting colleagues, leaders, and clients.
+        </p>
+      </section>
+      <!-- Contatos -->
+    </div>
+
+    <!-- Habilidades -->
+    <section id="skills">
+      <div class="row">
+        <div class="division"></div>
+        <h2>Skills</h2>
+        <div class="division"></div>
+      </div>
+      <div class="row-2">
+        <section id="soft-skills">
+          <h3>Soft</h3>
+          <p>
+            <b>Problem Analysis</b> – Identifying and diagnosing open challenges, proposing viable solutions aligned
+            with
+            business
+            objectives.
+          </p>
+          <p>
+            <b>Problem Solving</b> – Recognized by leadership as a versatile professional, capable of solving issues of
+            different
+            natures, actively collaborating with the areas involved.
+          </p>
+          <p>
+            <b>Teamwork</b> – Collaborative profile, with a low tendency towards individualism; I value collective
+            effort and
+            help
+            peers, managers, and clients achieve consistent results.
+          </p>
+          <p>
+            <b>Transparency</b> – Committed to clarity and honesty in interactions, ensuring that all parties are
+            aligned and
+            informed.
+          </p>
+        </section>
+        <section id="hard-skills">
+          <h3>Hard</h3>
+          <table>
+            <thead>
+              <th>Name</th>
+              <th>Grade</th>
+              <th>Years</th>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Go</td>
+                <td>5/5</td>
+                <td>4</td>
+              </tr>
+              <tr>
+                <td>JS/TS</td>
+                <td>3/5</td>
+                <td>2</td>
+              </tr>
+              <tr>
+                <td>Python</td>
+                <td>3/5</td>
+                <td>2</td>
+              </tr>
+              <tr>
+                <td>PostgreSQL</td>
+                <td>5/5</td>
+                <td>5</td>
+              </tr>
+              <tr>
+                <td>Architecture & Design</td>
+                <td>4/5</td>
+                <td>3</td>
+              </tr>
+              <tr>
+                <td>Tec. Writing</td>
+                <td>5/5</td>
+                <td>5</td>
+              </tr>
+              <tr>
+                <td>Observability</td>
+                <td>5/5</td>
+                <td>4</td>
+              </tr>
+              <tr>
+                <td>Kubernetes</td>
+                <td>3/5</td>
+                <td>3</td>
+              </tr>
+              <tr>
+                <td>Kafka & Amazon SQS</td>
+                <td>5/5</td>
+                <td>4</td>
+              </tr>
+              <tr>
+                <td>LLM & Agents</td>
+                <td>4/5</td>
+                <td>1</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="row">
+        <div class="division"></div>
+        <h2>Prev. Experience</h2>
+        <div class="division"></div>
+      </div>
+
+      <h3>
+        SWE Back-end <i>at</i> Stone Co. <i>for</i> 4 years
+      </h3>
+      <div class="row-3">
+        <section>
+          <h4>
+            Responsabilities
+          </h4>
+          <p>
+            <b>Solution Modeling</b> – Designing scalable and resilient architectures aligned with business needs.
+          </p>
+          <p>
+            <b>Development</b> – Coding critical services in Go, Python, and JS/TS, following clean code and
+            test-driven
+            development best practices.
+          </p>
+          <p>
+            <b>QA</b> - Not only by creating unit tests, but also by using other quality assurance techniques such as
+            integrated tests, stress tests, and creating quality parameters in the form of SLAs.
+          </p>
+          <p>
+            <b>Mentoring</b> – Providing technical guidance to new team members, promoting the dissemination of
+            knowledge and
+            best practices.
+          </p>
+          <p>
+            <b>Documentation</b> – Producing clear and up-to-date documentation, facilitating maintenance and knowledge
+            transfer.
+          </p>
+          <p>
+            <b>Internal Client Support</b> – Meeting the demands of internal squads, ensuring that the delivered
+            solutions meet
+            operational requirements.
+          </p>
+          <p>
+            <b>Incident Resolution</b> – Proactively identifying and correcting production failures, minimizing impacts
+            on the
+            end user.
+          </p>
+        </section>
+        <section>
+          <h4>
+            Projects
+          </h4>
+          <p>
+            <b>Back-end For Front-end</b> – Implementation of Backend-for-Frontend layers that optimized data delivery
+            to front-end applications, improving latency perceived by users.
+          </p>
+          <p>
+            <b>Feature Flag System</b> – Feature control framework that enabled gradual releases and A/B testing without
+            service interruptions.
+          </p>
+          <p>
+            <b>Front-end Development Utilities</b> – Services for front-end and mobile developers, creating flexible
+            tools aimed
+            at reducing the time needed to deliver changes to apps and generating greater interactivity.
+          </p>
+        </section>
+      </div>
+    </section>
+
+
+    <div class="row-4">
+      <section>
+        <div class="row">
+          <div class="division"></div>
+          <h2>Education</h2>
+          <div class="division"></div>
+        </div>
+
+        <section id="education">
+          <p>2025</p>
+          <section>
+            <p>
+              <b>
+                Computer Engineering
+              </b>
+            </p>
+            <p>
+              <i>
+                BACHELOR OF SCIENCE
+              </i>
+            </p>
+            <p>
+              <i>
+                IFCE, Ceará, Brazil
+              </i>
+            </p>
+          </section>
+        </section>
+      </section>
+      <section id="contacts">
+        <ul>
+          <li>linkedin.com/in/regis-melgaco</li>
+          <li>github.com/regismelgaco</li>
+          <li>hire@regisma.eng.br</li>
+          <li>+55 (85) 99140-0976</li>
+          <li>Fortaleza - CE, Brazil</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+</body>
+
+</html>
